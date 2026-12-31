@@ -27,7 +27,7 @@ services:
       - wuzapi-network
       # Rede do Coolify: permite resolver Postgres gerenciado (host interno, ex. container do recurso).
       - coolify
-    restart: on-failure
+    restart: unless-stopped
 
   db:
     image: postgres:16
